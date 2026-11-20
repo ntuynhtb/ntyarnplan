@@ -1,0 +1,19 @@
+{
+  "name": "Sợi cần cấp",
+  "short_name": "Sợi cần cấp",
+  "description": "Tính sợi cần cấp để dệt khăn theo định mức chung — © 2026 Bản quyền thuộc NTUYNHTB",
+  "lang": "vi",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a1428",
+  "theme_color": "#0b2d5c",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
